@@ -7,6 +7,12 @@ const cors = require('cors');
 // con esto leemos las claves secretas del archivo .env (todavia no lo creamos, mas adelante)
 require('dotenv').config();
 
+// traemos la funcion que conecta con la base de datos
+const connectDB = require('./config/db');
+
+// ejecutamos la conexion
+connectDB();
+
 // aqui creamos el servidor, la variable app es el servidor como tal
 const app = express();
 
